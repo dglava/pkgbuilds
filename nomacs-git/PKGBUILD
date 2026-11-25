@@ -1,5 +1,5 @@
 pkgname=nomacs-git
-pkgver=3.2.0.r3133.g7633e737
+pkgver=3.2.0.r3284.g4c881488
 pkgrel=1
 pkgdesc="A QT image viewer"
 arch=("x86_64")

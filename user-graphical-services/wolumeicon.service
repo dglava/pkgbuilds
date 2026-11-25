@@ -1,7 +1,7 @@
 [Unit]
 Description=Volume tray icon
 Requires=panel.service
-After=panel.service pipewire.service
+After=panel.service wireplumber.service
 PartOf=user-graphical.target
 BindsTo=user-graphical.target
 

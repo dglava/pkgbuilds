@@ -1,5 +1,5 @@
 pkgname=rkvm
-pkgver=0.6.1
+pkgver=0.7.1
 pkgrel=1
 pkgdesc="Virtual KVM switch for Linux machines"
 arch=('any')
@@ -7,8 +7,8 @@ url="https://github.com/htrefil/rkvm"
 license=('GPL-3.0-or-later')
 depends=('libevdev')
 makedepends=('cargo' 'clang')
-source=("https://github.com/htrefil/rkvm/archive/refs/tags/0.6.1.tar.gz")
-sha256sums=('34facdbeccee944d2b0606f273eafa0920857ffa3da2fbf8e567d0bb6b36430d')
+source=("https://github.com/htrefil/rkvm/archive/refs/tags/${pkgver}.tar.gz")
+sha256sums=('ccaec230e765e4b12c5055b6e4383debd5b91b93e70f8746c8fc5cd44db4086a')
 options=('!lto')
 
 build() {

@@ -4,7 +4,7 @@ pkgver=0.24.18
 pkgrel=1
 pkgdesc='Flexible, powerful, server-side application for playing music'
 url='http://www.musicpd.org/'
-license=('GPL')
+license=('GPL-2.0-only')
 arch=('i686' 'x86_64')
 depends=('ffmpeg' 'curl'
          'sqlite' 'wavpack' 'libid3tag' 'yajl' 'libmpdclient'

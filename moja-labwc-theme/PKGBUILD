@@ -3,7 +3,7 @@ pkgver=1
 pkgrel=1
 pkgdesc="A simple, dark, labwc theme"
 arch=('any')
-license=('GPL3')
+license=('GPL-3.0-or-later')
 
 package() {
   install -d -m755 "$pkgdir/usr/share/themes/"

@@ -4,7 +4,7 @@ pkgrel=1
 pkgdesc="Additional columns for the list view in Nemo"
 arch=('any')
 url="https://github.com/linuxmint/nemo-extensions"
-license=('GPL2')
+license=('GPL-2.0-only')
 depends=('nemo-python' 'python-mutagen' 'python-pymediainfo'
          'python-pillow')
 conflicts=('nemo-media-columns')
